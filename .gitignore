@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Event screenshots and logs
+events/screenshots/
+events/events.csv
+
+# VS Code settings
+.vscode/
+
+# Secret files
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# Unused models folder
+models/
